@@ -1,0 +1,4 @@
+# Force LF line endings for all files that go into containers
+.devcontainer/** text eol=lf
+Dockerfile text eol=lf
+*.sh text eol=lf
